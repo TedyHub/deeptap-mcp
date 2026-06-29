@@ -1,0 +1,40 @@
+{
+  "name": "deeptap-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for DeepTap — configure iOS Universal Links / Android App Links and verify them from your coding agent.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "deeptap-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "deeptap",
+    "deep-links",
+    "universal-links",
+    "app-links",
+    "ios",
+    "android"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
